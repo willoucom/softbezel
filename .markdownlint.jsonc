@@ -1,0 +1,5 @@
+// markdownlint configuration: default rules, except long table rows,
+// which Markdown can't wrap.
+{
+  "MD013": { "tables": false }
+}
